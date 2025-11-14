@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="Kaffee, Espresso, Cappuccino, Sara Zand, Kaffee Tipps">
+    <meta name="description" content="Dies ist Saras Webseite über guten Kaffee. Tipps, Rezepte und mehr">
+    <meta name="author" content="Sara Zand">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="icon" href="inc/img/Favicon-SZ.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="inc/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="inc/css/style.css">
+    <script src="inc/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="inc/jquery/jquery-3.7.1.js"></script>
+</head>
+<body class="bg-light text-dark">
+<header class="sticky-top bg-dark text-light py-4">
+    <div class="container">
+        <h3 class="mb-3 mt-2 text-center">Ich bin Sara, die Kaffee-Liebhaberin <img
+                src="inc/img/breakfast.png" id="breakfast-id" alt="White Cat"></h3>
+        <hr>
+        <nav class="nav">
+            <a class="nav-link text-light" href="#about-me-id">Über mich</a>
+            <a class="nav-link text-light" href="#skills-id">Fähigkeiten</a>
+            <div class="dropdown">
+                <button class="nav-link text-light bg-dark
+            dropdown-toggle border-0" data-bs-toggle="dropdown">Projekte
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#projects-article-one">Workshops</a></li>
+                    <li><a class="dropdown-item" href="#projects-article-two">Services</a></li>
+                    <li><a class="dropdown-item disabled">Coming soon...</a></li>
+                </ul>
+            </div>
+            <a class="nav-link text-light" href="Contact.html" target="_blank">Kontakt <i class="fa-solid fa-clone">
+            </i></a><a class="nav-link text-light d-flex ms-auto" href="login.html" target="_blank">
+                <i class="fa-regular fa-user me-2"></i> login | create an account <i
+                    class="fa-solid fa-user-plus ms-2"></i></a>
+        </nav>
+    </div>
+</header>
+<main class=" con1 container py-5">
+    <!-- greeting -->
+    <div class="text-center">
+        <p id="greeting-id" class="fs-3 p-3"></p>
+    </div>
+    <!-- musicDarkLightBtnDate -->
+    <div class="row justify-content-center mb-4">
+        <div class="col-md-4 text-center">
+            <audio controls class="w-100 shadow">
+                <source src="inc/audio/PaulPittmanMoonlightSonata.mp3" type="audio/mp3">
+                Dein Browser unterstützt das Audio-Element nicht.
+            </audio>
+        </div>
+        <div class="col-md-4 text-center mt-1">
+            <button class="btn btn-outline-dark shadow p-2" id="dark-mode-button" onclick="swithToDarkMode()"> Light <i
+                    class="fa-regular fa-sun"></i> / Dark <i class="fa-regular fa-moon"></i>
+            </button>
+        </div>
+        <div class="col-md-4 text-center mt-1">
+            <button class="btn btn-outline-dark shadow p-2" id="time-button" onclick="showdate()">
+                The Time? <i class="fa-regular fa-clock"></i>
+            </button>
+        </div>
+    </div>
+    <!-- downBtn -->
+    <div class="text-center m-5">
+        <a href="#aside-id" class="text-dark">
+            <i class="fa-solid fa-hand-point-down fa-2x"></i>
+        </a>
+    </div>
+    <!-- sec1AboutMe -->
+    <section id="about-me-id" class="mb-5">
+        <h2 class="border border-start-0 p-3 border-secondary shadow" id="aboutMeH2Id"> Über mich <img
+                src="inc/img/bf2.png" alt="Me"></h2>
+        <p class="lead p-4">
+            Hallo, ich bin Sara Zand und liebe guten Kaffee in allen Variationen. Auf dieser Seite teile ich meine
+            Leidenschaft für Kaffee, von interessanten Tipps über leckere Rezepte bis hin zu kleinen Geschichten rund
+            ums Kaffeetrinken.
+        </p>
+        <!-- carousel -->
+        <div id="carousel" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active" aria-current="true"
+                        aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://huupa.coffee/cdn/shop/articles/Tipos_de_molido-256737.jpg?v=1749234576"
+                         class="d-block w-100" alt="coffee-beans">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Work Mode</h5>
+                        <p>Kaffee + Code = Glückseligkeit!</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="inc/img/LaMarzocco_Linea_Micra-The-Kitchen-Barista.png" class="d-block w-100"
+                         alt="La Marzocco Kaffeemaschine">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.americanexpress.com/de-de/amexcited/media/cache/article_intro_hero/cms/2022/06/kaffeespezialitaeten-titelbild.jpg?185531"
+                         class="d-block w-100" alt="coffee-caps">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+    <!-- sec2Skills -->
+    <section id="skills-id" class="mb-5">
+        <h2 class="mb-4 border border-start-0 p-3 border-secondary shadow">Fähigkeiten <img
+                src="inc/img/bf3.png" alt="Me">
+        </h2>
+        <ul class="list-group mx-auto my-5 fs-5">
+            <li class="list-group-item shadow-hover">&#x2615; Kaffeewissen, Sorten, Röstungen, Zubereitungen</li>
+            <li class="list-group-item shadow-hover">&#x1F6E0; Kaffeemaschinen-Service & Wartung</li>
+            <li class="list-group-item shadow-hover">&#x2699; Umgang mit Mühlen & Zubehör</li>
+            <li class="list-group-item shadow-hover">&#x1F3A8; Barista-Skills & Latte Art</li>
+            <li class="list-group-item shadow-hover">&#x1F4AC; Beratung & Tipps</li>
+            <li class="list-group-item shadow-hover">&#x1F443; Sensorik & Verkostung</li>
+            <li class="list-group-item shadow-hover">&#x1F4DA; Workshops & Schulungen</li>
+            <li class="list-group-item shadow-hover">&#x1F9E0; Kreativität & Innovation</li>
+            <li class="list-group-item shadow-hover">&#x1F5C2; Organisation & Planung</li>
+            <li class="list-group-item shadow-hover">&#x1F527; Technik & Wartung</li>
+        </ul>
+    </section>
+    <!-- sec3Projects -->
+    <section id="projects-id" class="mb-5 text-center">
+        <h2 class="mb-4 border border-start-0 p-3 text-start border-secondary shadow">Projekte <img
+                src="inc/img/bf4.png" alt="Me">
+        </h2>
+        <!-- sec3Article1 -->
+        <article class="mb-4" id="projects-article-one">
+            <div class="text-start my-5">
+                <h3>Kaffee-Workshop für Anfänger</h3>
+                <p>Workshop mit Fokus auf Espresso, Cappuccino & Latte Art.</p></div>
+            <div class="card mb-3 mw-100 shadow-hover">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="inc/img/Workshop1.jpg" class="img-fluid rounded-start h-100 " alt="Latte Art Workshop">
+                    </div>
+                    <div class="col-md-8 text-dark">
+                        <div class="card-body">
+                            <h5 class="card-title pt-4">Latte Art &#9832;</h5>
+                            <p class="card-text text-start pt-3">A <b> "Latte Art Kurs" </b> is a hands-on training
+                                designed
+                                for coffee lovers,
+                                baristas, or anyone who wants to learn how to create beautiful patterns in coffee
+                                drinks. The course usually starts with an introduction to milk texturing, espresso
+                                extraction, and the science behind creating perfect micro-foam. Participants learn how
+                                the right temperature, milk consistency, and pour speed play a key role in shaping the
+                                final design on a cup of coffee.
+                                During the course, students practice classic designs such as the<b> heart &#128150;
+                                    tulip &#127799;
+                                    swan &#129442; </b> step by step. Professional trainers demonstrate the techniques
+                                first
+                                and then guide each participant to pour their own designs. The course often includes
+                                practical tips on handling the milk pitcher, controlling hand movements, and maintaining
+                                the right angle while pouring. This practice builds confidence and precision with every
+                                cup.
+                                By the end of the training, participants not only improve their technical skills but
+                                also gain an artistic touch, making their coffee creations more visually appealing. Most
+                                courses provide a certificate of completion and are available for different skill levels
+                                — from beginners to advanced baristas. Many workshops also offer small group sizes to
+                                ensure personal guidance and a relaxed learning atmosphere.
+                            </p>
+                            <div class="card-text text-end m-3">
+                                <div class="text-danger"><i class="fa-solid fa-exclamation"></i> Next available Latte
+                                    Art course: 30.03.2026 - 13:30:00 <i class="fa-solid fa-exclamation"></i>
+                                    <p id="timer"></p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-3 mw-100 shadow-hover">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="inc/img/Workshop2.jpg" class="img-fluid rounded-start h-100" alt="Cupping Kurs">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body text-dark">
+                            <h5 class="card-title pt-4">Cupping Kurs &#128105;&#127996;&#8205;&#127979;</h5>
+                            <p class="card-text text-start pt-3">Ein <b>"Cupping Kurs"</b> ist ein praxisorientierter
+                                Workshop, in dem man lernt, Kaffee professionell zu verkosten und die verschiedenen
+                                Aromen, Säure, Körper und Nachgeschmack zu beurteilen. Ziel des Kurses ist es, das
+                                eigene sensorische Verständnis zu schärfen und die Unterschiede zwischen Kaffeesorten
+                                und Röstungen erkennen zu können.
+                                Während des Kurses lernen die Teilnehmer die richtige Vorbereitung der Bohnen, das
+                                Mahlen, Abmessen und das standardisierte Aufgießen des Kaffees. Anschließend werden die
+                                Kaffees mit speziellen Löffeln verkostet, um ihre unterschiedlichen Geschmacksnoten wie
+                                Schokolade, Karamell, Früchte oder Nüsse gezielt zu erkennen. Trainer geben hilfreiche
+                                Tipps, wie man sensorische Eindrücke beschreibt und vergleicht, um ein professionelles
+                                Urteil über die Qualität eines Kaffees abzugeben.
+                                Der Cupping Kurs richtet sich an Baristas, Café-Besitzer, Röstereien oder
+                                Kaffeeliebhaber, die ihr Wissen vertiefen möchten. Oft finden die Workshops in kleinen
+                                Gruppen statt, sodass eine persönliche Betreuung möglich ist. Am Ende erhalten die
+                                Teilnehmer häufig ein Zertifikat, das die Teilnahme bestätigt, und sie können ihr neu
+                                erworbenes Wissen direkt in der Praxis anwenden.
+                            </p>
+                            <p class="card-text text-end m-3"><small class="text-body-secondary">Last update
+                                <time datetime="2025-10-01">10.10.2025</time>
+                            </small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-3 mw-100 shadow-hover">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="inc/img/Workshop3.jpg" class="img-fluid rounded-start h-100" alt="Barista Training">
+                    </div>
+                    <div class="col-md-8 text-dark">
+                        <div class="card-body">
+                            <h5 class="card-title pt-4">Barista Training &#x2615;</h5>
+                            <p class="card-text text-start pt-3"><b>Barista Training</b> is a practical course teaching
+                                essential skills for professional baristas, including espresso preparation, milk
+                                frothing, latte art, and handling coffee equipment. Participants gain hands-on
+                                experience, learn about coffee beans and workflow efficiency, and finish with the
+                                knowledge and skills to work confidently in a café, often receiving a certificate of
+                                completion.
+                            </p>
+                            <a href="https://www.scaaustria.com/" target="_blank"
+                               class="btn btn-outline-dark float-end m-3">Learn more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+        <!-- sec3Article2 -->
+        <article id="projects-article-two">
+            <div class="text-start my-5">
+                <h3>Maschinenwartung & Reparatur</h3>
+                <p>Regelmäßige Wartung und kleine Reparaturen an professionellen Kaffeemaschinen.</p></div>
+            <div class="row row-cols-1 row-cols-md-2 g-4 text-dark">
+                <div class="col">
+                    <div class="card h-100 shadow-hover">
+                        <img src="inc/img/RT1.jpg" class="img-fluid"
+                             alt="Foto von Kaffeemaschine Reparatur">
+                        <div class="card-body">
+                            <h5 class="card-title pt-4">Bauteile der Linea Mini</h5>
+                            <p class="card-text text-start pt-3">Auf diesem Foto sehen Sie die wichtigsten Bauteile der
+                                Linea Mini – von Pumpen über Heizsysteme bis zu Ventilen. Jedes Teil sorgt dafür, dass
+                                die Maschine präzise Temperatur, optimalen Druck und gleichbleibende Kaffeequalität
+                                liefert.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-hover">
+                        <img src="inc/img/RT2.jpg" class="img-fluid"
+                             alt="Foto von Kaffeemaschine Reparatur">
+                        <div class="card-body">
+                            <h5 class="card-title pt-4">Reparatur der Maschine</h5>
+                            <p class="card-text text-start pt-3">Mit Sorgfalt und Fachwissen führen wir Wartung und
+                                Reparaturen durch, damit Ihre Kaffeemaschine zuverlässig arbeitet und weiterhin
+                                perfekten Espresso liefert.</p>
+                            <a class="btn btn-outline-dark m-3" target="_blank"
+                               href="https://education.sca.coffee/coffee-technicians-program">
+                                SCA Technicians Program </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </section>
+    <!-- <div class="bg-dark text-light text-center p-5 m-5">
+        <h1 class="mb-4">Mini Coffee Quiz</h1>
+        <p id="question"></p> <br>
+        <div id="answers"></div>
+        <p id="score"></p>
+    </div>-->
+    <!-- youtubeLinks -->
+    <aside class="text-center border-top pt-4 mt-5" id="aside-id">
+        <p class="lead">Morning Espresso Routines on the Linea Mini</p>
+        <iframe width="470" height="315" src="https://www.youtube.com/embed/XZoCelNxSJQ"
+                title="Morning Espresso Routines on the Linea Mini" allowfullscreen
+                class="mb-3 rounded"></iframe>
+        <br><br>
+        <div class="row gap-1">
+            <p>Webseiten von La Marzocco:</p>
+            <a class="me-5 col" href="https://www.lamarzocco.com/it/it/" target="_blank"> IT
+                <img src="inc/img/soldier.png" alt="Italy" class="flag-class">
+            </a>
+            <a href="https://www.lamarzocco.com/ae/en/" target="_blank" class="me-5 col"> UAE
+                <img src="inc/img/arab-man.png" alt="arab man" class="flag-class">
+            </a>
+            <a href="https://lamarzoccousa.com/" target="_blank" class="me-5 col"> USA
+                <img src="inc/img/statue-of-liberty.png" alt="statue-of-liberty" class="flag-class rounded-circle">
+            </a>
+            <a href="https://lamarzocco.com/at/de/" target="_blank" class="me-5 col"> AT
+                <img src="inc/img/oktoberfest.png" alt="Austria" class="flag-class">
+            </a>
+            <a href="https://lamarzoccosa.co.za/" target="_blank" class="me-5 col"> ZAF
+                <img src="inc/img/black-woman.png" alt="black woman" class="flag-class">
+            </a>
+        </div>
+    </aside>
+    <!-- upbtn -->
+    <div class="text-center mt-5">
+        <a href="#greeting-id" class="text-dark"><i class="fa-solid fa-hand-point-up fa-2x"></i></a>
+    </div><br>
+    <!-- calculatorWeather -->
+    <div id="js-test" class="bg-dark text-light text-center p-2">
+        <h3 class="p-4">Taschenrechner</h3>
+        <label for="zahl1"></label><input id="zahl1" type="number" placeholder="Zahl 1">
+        <label for="zahl2"></label><input id="zahl2" type="number" placeholder="Zahl 2">
+        <button id="addbtn">Addieren</button>
+        <p id="ergebnis"></p>
+        <hr>
+        <p id="wetter"></p>
+    </div>
+</main>
+<footer class="bg-dark text-light text-center py-3">
+    <p class="fs-3">#MakeCoffeeBetter</p>
+    <div class="fs-5">
+        <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/?locale=de_DE" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://at.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://x.com/" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+    <br>
+    <div class="text-secondary">
+        <p class="mb-0">SaraZand | +43 670 12301230123 | sara.zand@portofolio.at | Musterstraße 12/30, 1230 Wien</p>
+        <small>&copy; 2025 Sara Zand. Alle Rechte vorbehalten.</small> <br> <br>
+        <a href="https://sca.coffee/" target="_blank"></a>
+    </div>
+    <img src="inc/img/SCA.png" class="img-thumbnail bg-dark border-0" alt="sca-logo" id="scaMemberImgId">
+</footer>
+<script src="inc/js/style.js"></script>
+</body>
+</html>

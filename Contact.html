@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="keywords" content="Kaffee, Espresso, Cappuccino, Sara Zand, Kaffee Tipps">
+  <meta name="description" content="Dies ist Saras Webseite über guten Kaffee. Tipps, Rezepte und mehr">
+  <meta name="author" content="Sara Zand">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio/Kontakt</title>
+  <link rel="icon" href="inc/img/Favicon-SZ.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="inc/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" type="text/css" href="inc/css/style.css">
+  <script src="inc/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<header class="sticky-top bg-dark text-light py-4">
+  <div class="container">
+    <h2 class="mb-3 mt-2 text-center">Ich bin Sara, die Kaffee-Liebhaberin <img
+            src="inc/img/breakfast.png" id="breakfast-id" alt="White Cat"></h2><hr>
+    <nav class="nav">
+      <a class="nav-link text-light" href="index.html">Home <i class="fa-solid fa-house"></i></a>
+      <a class="nav-link text-light d-flex ms-auto" href="login.html" target="_blank">
+        <i class="fa-regular fa-user me-2"></i> login | create an account <i class="fa-solid fa-user-plus ms-2"></i></a>
+    </nav>
+  </div>
+</header>
+<main>
+<section id="contact-id" class="mb-5 mt-5 container">
+  <h2 class="mb-4 border border-start-0 border-color p-3 border-secondary shadow">Kontakt <img
+          src="inc/img/bf5.png" alt="Me"></h2>
+  <h3 class="lead text-center p-5">Hast du Fragen rund um Kaffee?
+    Möchtest du dich für unsere Workshops anmelden?
+    Dann lass es uns wissen! </h3>
+  <form class="mx-auto">
+    <div class="mb-3">
+      <label for="firstname" class="form-label me-2">Vor- & Nachname </label><i
+            class="fa-solid fa-circle-user"></i>
+      <input type="text" id="firstname" class="form-control" placeholder="First & Last name" required>
+    </div>
+    <div class="mb-3">
+      <label for="email" class="form-label me-2">E-Mail</label><i class="fa-solid fa-envelope"></i>
+      <input type="email" id="email" class="form-control" placeholder="Email address" required>
+    </div>
+    <div class="mb-3">
+      <label for="msg" class="form-label me-2">Nachricht</label><i class="fa-solid fa-comment"></i>
+      <textarea id="msg" class="form-control" placeholder="Write box"></textarea>
+    </div>
+    <div class="accordion my-4 m-auto selectable" id="accordion">
+      <p> Text Vorlagen <i class="fa-solid fa-file-lines"></i></p>
+      <div class="accordion-item text-dark">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne">
+            Barista Kurs
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordion">
+          <p class="accordion-body m-auto text-center">
+            „Hallo,
+            ich möchte gerne Ihr Barista Training besuchen. Könnten Sie mir bitte Informationen zu den
+            nächsten Terminen, Kursinhalten und Anmeldungsmöglichkeiten senden? Vielen Dank!“
+          </p></div>
+      </div>
+      <div class="accordion-item text-dark">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo">Maschinen Service
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordion">
+          <p class="accordion-body m-auto text-center">
+            „Hallo, ich interessiere mich für Ihren Maschinen Service. Könnten Sie mir bitte Infos zu
+            den Leistungen, Terminen und Kosten zukommen lassen? Vielen Dank im Voraus!“</p></div>
+      </div>
+      <div class="accordion-item text-dark">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree">
+            Technische Training
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordion">
+          <p class="accordion-body m-auto text-center">
+            „Hallo, ich würde gerne an Ihrem technischen Training teilnehmen. Können Sie mir bitte die
+            nächsten Termine, Inhalte und die Anmeldung mitteilen? Vielen Dank!“</p></div>
+      </div>
+    </div>
+    <div class="mb-3">
+      <label class="form-check-label">
+        <input class="form-check-input" type="checkbox" name="remember"> Remember me <i
+              class="fa-solid fa-brain"></i></label>
+    </div>
+    <button type="submit" class="btn btn-dark w-100" id="Send-btn-id">Senden! <i
+            class="fa-regular fa-paper-plane"></i></button>
+  </form>
+</section>
+</main>
+<footer class="bg-dark text-light text-center py-3 bottom-0">
+  <p class="fs-3">#MakeCoffeeBetter</p>
+  <div class="fs-5">
+    <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.facebook.com/?locale=de_DE" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+    <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+    <a href="https://at.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="https://x.com/" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+  </div>
+  <br>
+  <div class="text-secondary">
+    <p class="mb-0">SaraZand | +43 670 12301230123 | sara.zand@portofolio.at | Musterstraße 12/30, 1230 Wien</p>
+    <small>&copy; 2025 Sara Zand. Alle Rechte vorbehalten.</small> <br> <br>
+    <a href="https://sca.coffee/" target="_blank"></a>
+  </div>
+  <img src="inc/img/SCA.png" class="img-thumbnail bg-dark border-0" alt="sca-logo">
+</footer>
+<script src="inc/js/style.js"></script>
+</body>
+</html>

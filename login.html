@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="Kaffee, Espresso, Cappuccino, Sara Zand, Kaffee Tipps">
+    <meta name="description" content="Dies ist Saras Webseite über guten Kaffee. Tipps, Rezepte und mehr">
+    <meta name="author" content="Sara Zand">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio/Login</title>
+    <link rel="icon" href="inc/img/Favicon-SZ.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="inc/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="inc/css/style.css">
+    <script src="inc/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<header class="sticky-top bg-dark text-light py-4">
+    <div class="container">
+        <h2 class="mb-3 mt-2 text-center">Ich bin Sara, die Kaffee-Liebhaberin <img
+                src="inc/img/breakfast.png" id="breakfast-id" alt="White Cat"></h2>
+        <hr>
+        <nav class="nav">
+            <a class="nav-link text-light" href="index.html">Home <i class="fa-solid fa-house"></i></a>
+            <a class="nav-link text-light" href="Contact.html" target="_blank">Kontakt <i class="fa-solid fa-clone"></i></a>
+            <a class="nav-link text-light" href=" "></a>
+        </nav>
+    </div>
+</header>
+<main class="container justify-content-center my-5">
+    <div class="card auth-card shadow-sm">
+        <div class="row g-0">
+            <div class="col-md-5 d-none d-md-block bg-light p-4">
+                <h3 class="mt-3">Willkommen zurück!</h3>
+                <p class="text-muted">Melde dich an, um Zugriff auf dein Konto zu erhalten. Noch kein Konto?
+                    Erstelle eines.</p>
+                <img src="inc/img/Login-Coffee.png"
+                     alt="Coffee" class="img-fluid rounded">
+            </div>
+            <div class="col-md-7 p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h4 id="card-title">Anmelden</h4>
+                    <div>
+                        <small class="text-muted">Noch kein Konto? <span id="show-register"
+                        class="form-toggle text-primary">Registrieren</span></small>
+                    </div>
+                </div>
+                <form id="login-form" novalidate>
+                    <div class="mb-3">
+                        <label for="loginEmail" class="form-label">E-Mail</label>
+                        <input type="email" class="form-control" id="loginEmail" required>
+                        <div class="invalid-feedback">Bitte gültige E-Mail eingeben.</div>
+                    </div>
+                    <div class="mb-3 position-relative">
+                        <label for="loginPassword" class="form-label">Passwort</label>
+                        <div class="input-group">
+                            <input type="password" class="form-control" id="loginPassword" required minlength="6">
+                            <span class="input-group-text password-toggle" id="toggleLoginPwd">👁️</span>
+                            <div class="invalid-feedback">Bitte Passwort (mind. 6 Zeichen) eingeben.</div>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">Angemeldet bleiben</label>
+                        </div>
+                        <a href="#" class="small">Passwort vergessen?</a>
+                    </div>
+
+                    <div class="d-grid mb-3">
+                        <button type="submit" class="btn btn-primary">Anmelden</button>
+                    </div>
+                </form>
+                <form id="register-form" class="d-none" novalidate>
+                    <div class="mb-3">
+                        <label for="regUsername" class="form-label">Benutzername</label>
+                        <input type="text" class="form-control" id="regUsername" required
+                               pattern="^[a-zA-Z0-9_\-]{3,20}$">
+                        <div class="invalid-feedback">3–20 Zeichen: Buchstaben, Zahlen, Unterstrich oder
+                            Bindestrich.
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regEmail" class="form-label">E-Mail</label>
+                        <input type="email" class="form-control" id="regEmail" required>
+                        <div class="invalid-feedback">Bitte gültige E-Mail eingeben.</div>
+                    </div>
+                    <div class="mb-3 position-relative">
+                        <label for="regPassword" class="form-label">Passwort</label>
+                        <div class="input-group">
+                            <input type="password" class="form-control" id="regPassword" required minlength="6">
+                            <span class="input-group-text password-toggle" id="toggleRegPwd">👁️</span>
+                            <div class="invalid-feedback">Mindestens 6 Zeichen.</div>
+                        </div>
+                    </div>
+                    <div class="mb-3 position-relative">
+                        <label for="regPasswordConfirm" class="form-label">Passwort wiederholen</label>
+                        <input type="password" class="form-control" id="regPasswordConfirm" required minlength="6">
+                        <div class="invalid-feedback">Passwörter müssen übereinstimmen.</div>
+                    </div>
+                    <div class="d-grid mb-3">
+                        <button type="submit" class="btn btn-success">Konto erstellen</button>
+                    </div>
+                    <div class="text-center small text-muted">Schon ein Konto? <span id="show-login"
+                    class="form-toggle text-primary">Anmelden</span>
+                    </div>
+                </form>
+                <hr>
+                <small class="text-muted">© Deine Website</small>
+            </div>
+        </div>
+    </div>
+</main>
+<footer class="sticky-bottom bg-dark text-light text-center py-3">
+    <p class="fs-3">#MakeCoffeeBetter</p>
+    <div class="fs-5">
+        <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/?locale=de_DE" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://at.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://x.com/" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+    <br>
+    <div class="text-secondary">
+        <p class="mb-0">SaraZand | +43 670 12301230123 | sara.zand@portofolio.at | Musterstraße 12/30, 1230 Wien</p>
+        <small>&copy; 2025 Sara Zand. Alle Rechte vorbehalten.</small> <br> <br>
+        <a href="https://sca.coffee/" target="_blank"></a>
+    </div>
+    <img src="inc/img/SCA.png" class="img-thumbnail bg-dark border-0" alt="sca-logo">
+</footer>
+<script src="inc/js/style.js"></script>
+</body>
+</html>
