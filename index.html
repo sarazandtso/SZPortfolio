@@ -60,13 +60,13 @@
         </div>
         <div class="col-md-4 text-center mt-1">
             <button class="btn btn-outline-dark shadow p-2" id="time-button" onclick="showdate()">
-                The Time? <i class="fa-regular fa-clock"></i>
+                The Date? <i class="fa-regular fa-calendar"></i>
             </button>
         </div>
     </div>
     <!-- downBtn -->
     <div class="text-center m-5">
-        <a href="#aside-id" class="text-dark">
+        <a href="#footerId" class="text-dark">
             <i class="fa-solid fa-hand-point-down fa-2x"></i>
         </a>
     </div>
@@ -115,25 +115,25 @@
     </section>
     <!-- sec2Skills -->
     <section id="skills-id" class="mb-5">
-        <h2 class="mb-4 border border-start-0 p-3 border-secondary shadow">Fähigkeiten <img
+        <h2 class="mb-4 border border-start-0 p-3 border-secondary shadow" id="h2SkillsId">Fähigkeiten <img
                 src="inc/img/bf3.png" alt="Me">
         </h2>
-        <ul class="list-group mx-auto my-5 fs-5">
-            <li class="list-group-item shadow-hover">&#x2615; Kaffeewissen, Sorten, Röstungen, Zubereitungen</li>
-            <li class="list-group-item shadow-hover">&#x1F6E0; Kaffeemaschinen-Service & Wartung</li>
-            <li class="list-group-item shadow-hover">&#x2699; Umgang mit Mühlen & Zubehör</li>
-            <li class="list-group-item shadow-hover">&#x1F3A8; Barista-Skills & Latte Art</li>
-            <li class="list-group-item shadow-hover">&#x1F4AC; Beratung & Tipps</li>
-            <li class="list-group-item shadow-hover">&#x1F443; Sensorik & Verkostung</li>
-            <li class="list-group-item shadow-hover">&#x1F4DA; Workshops & Schulungen</li>
-            <li class="list-group-item shadow-hover">&#x1F9E0; Kreativität & Innovation</li>
-            <li class="list-group-item shadow-hover">&#x1F5C2; Organisation & Planung</li>
-            <li class="list-group-item shadow-hover">&#x1F527; Technik & Wartung</li>
+        <ul class="list-group mx-auto my-5 fs-5" id="listGroupId">
+            <li class="list-group-item shadow-hover" id="LGI1">&#x2615; Kaffeewissen, Röstungen, Zubereitungen</li>
+            <li class="list-group-item shadow-hover" id="LGI2">&#x1F6E0; Kaffeemaschinen-Service & Wartung</li>
+            <li class="list-group-item shadow-hover" id="LGI3">&#x2699; Umgang mit Mühlen & Zubehör</li>
+            <li class="list-group-item shadow-hover" id="LGI4">&#x1F3A8; Barista-Skills & Latte Art</li>
+            <li class="list-group-item shadow-hover" id="LGI5">&#x1F4AC; Beratung & Tipps</li>
+            <li class="list-group-item shadow-hover" id="LGI6">&#x1F443; Sensorik & Verkostung</li>
+            <li class="list-group-item shadow-hover" id="LGI7">&#x1F4DA; Workshops & Schulungen</li>
+            <li class="list-group-item shadow-hover" id="LGI8">&#x1F9E0; Kreativität & Innovation</li>
+            <li class="list-group-item shadow-hover" id="LGI9">&#x1F5C2; Organisation & Planung</li>
+            <li class="list-group-item shadow-hover" id="LGI10">&#x1F527; Technik & Wartung</li>
         </ul>
     </section>
     <!-- sec3Projects -->
     <section id="projects-id" class="mb-5 text-center">
-        <h2 class="mb-4 border border-start-0 p-3 text-start border-secondary shadow">Projekte <img
+        <h2 class="mb-4 border border-start-0 p-3 text-start border-secondary shadow" id="projectH2Id">Projekte <img
                 src="inc/img/bf4.png" alt="Me">
         </h2>
         <!-- sec3Article1 -->
@@ -271,14 +271,15 @@
             </div>
         </article>
     </section>
-    <!-- <div class="bg-dark text-light text-center p-5 m-5">
-        <h1 class="mb-4">Mini Coffee Quiz</h1>
-        <p id="question"></p> <br>
-        <div id="answers"></div>
-        <p id="score"></p>
-    </div>-->
     <!-- youtubeLinks -->
-    <aside class="text-center border-top pt-4 mt-5" id="aside-id">
+    <hr>
+    <div class="row justify-content-center">
+        <button id="hide" class="btn btn-outline-dark col text-center mt-1 me-3">Hide Aside <i
+                class="fa-regular fa-eye-slash"></i></button>
+        <button id="show" class="btn btn-outline-dark col text-center mt-1">Show Aside <i
+                class="fa-regular fa-eye"></i></button>
+    </div>
+    <aside class="text-center pt-4 mt-2" id="aside-id">
         <p class="lead">Morning Espresso Routines on the Linea Mini</p>
         <iframe width="470" height="315" src="https://www.youtube.com/embed/XZoCelNxSJQ"
                 title="Morning Espresso Routines on the Linea Mini" allowfullscreen
@@ -301,24 +302,30 @@
             <a href="https://lamarzoccosa.co.za/" target="_blank" class="me-5 col"> ZAF
                 <img src="inc/img/black-woman.png" alt="black woman" class="flag-class">
             </a>
+        </div><br>
+        <!-- calculatorWeather -->
+        <div id="js-test" class="bg-dark text-light text-center p-2">
+            <h3 class="p-4">Taschenrechner</h3>
+            <label for="zahl1"></label><input id="zahl1" type="number" placeholder="Zahl 1">
+            <label for="operator"></label><select id="operator">
+                <option id="plus" value="+">+</option>
+                <option id="minus" value="-">−</option>
+                <option id="times" value="*">×</option>
+                <option id="divide" value="/">÷</option>
+            </select>
+            <label for="zahl2"></label><input id="zahl2" type="number" placeholder="Zahl 2">
+            <button id="addbtn">Ergebnis</button>
+            <p id="ergebnis"></p>
+            <hr>
+            <p id="wetter"></p>
         </div>
     </aside>
     <!-- upbtn -->
     <div class="text-center mt-5">
         <a href="#greeting-id" class="text-dark"><i class="fa-solid fa-hand-point-up fa-2x"></i></a>
-    </div><br>
-    <!-- calculatorWeather -->
-    <div id="js-test" class="bg-dark text-light text-center p-2">
-        <h3 class="p-4">Taschenrechner</h3>
-        <label for="zahl1"></label><input id="zahl1" type="number" placeholder="Zahl 1">
-        <label for="zahl2"></label><input id="zahl2" type="number" placeholder="Zahl 2">
-        <button id="addbtn">Addieren</button>
-        <p id="ergebnis"></p>
-        <hr>
-        <p id="wetter"></p>
     </div>
 </main>
-<footer class="bg-dark text-light text-center py-3">
+<footer class="bg-dark text-light text-center py-3" id="footerId">
     <p class="fs-3">#MakeCoffeeBetter</p>
     <div class="fs-5">
         <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
@@ -335,6 +342,6 @@
     </div>
     <img src="inc/img/SCA.png" class="img-thumbnail bg-dark border-0" alt="sca-logo" id="scaMemberImgId">
 </footer>
-<script src="inc/js/style.js"></script>
+<script src="inc/js/js2.js"></script>
 </body>
 </html>

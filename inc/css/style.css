@@ -19,20 +19,23 @@ body {
     .fa-solid, .fa-regular{
         color: white;
     }
-    #dark-mode-button, #time-button {
+    #dark-mode-button, #time-button, #hide, #show {
         background-color: darkgray;
-            .fa-solid, .fa-regular {
-                color: black;
+        .fa-solid, .fa-regular {
+            color: black;
         }
     }
+    h2 {
+        color: black;
+    }
 }
-#dark-mode-button:hover, #time-button:hover {
+#dark-mode-button:hover, #time-button:hover, #hide:hover, #show:hover {
     background-color: gray;
     .fa-regular, .fa-solid {
         color: white;
     }
 }
-#dark-mode-button, #time-button {
+#dark-mode-button, #time-button, #hide, #show {
     border-radius: 30px;
     width: 460px;
     max-width: 100%;
@@ -67,13 +70,18 @@ audio {
 .shadow-hover:hover {
     box-shadow: 0 .5rem 1rem rgba(0,0,0,.50);
 }
-/*.list-group-item {
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.6s ease, transform 0.6s ease;
+#scaMemberImgId {
+    cursor: zoom-out;
+}
+.list-group-item {
+    display: none;
+}
+.list-group {
+    list-style-type: none;
+}
+#greeting-id {
+    scroll-margin-top: 300px;
 }
 
-.list-group-item.show {
-    opacity: 1;
-    transform: translateY(0);
-}*/
+
+
